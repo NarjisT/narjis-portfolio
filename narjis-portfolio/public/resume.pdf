@@ -1,0 +1,267 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 9750 >>
+stream
+0.340 0.430 0.320 rg
+40.00 763.00 532.00 2.80 re f
+0.160 0.170 0.150 rg
+BT /F2 20.50 Tf 40.00 738.00 Td (NARJIS TABBASSUM) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 9.40 Tf 40.00 722.50 Td (AI & ML Undergraduate  |  Aspiring Developer  |  Bengaluru, India) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.40 Tf 40.00 708.50 Td (+91 91275 57707) Tj ET
+0.810 0.790 0.740 rg
+BT /F1 8.40 Tf 105.13 708.50 Td (   |   ) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.40 Tf 121.28 708.50 Td (narjis.tabb@gmail.com) Tj ET
+0.810 0.790 0.740 rg
+BT /F1 8.40 Tf 204.82 708.50 Td (   |   ) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.40 Tf 220.97 708.50 Td (github.com/NarjisT) Tj ET
+0.810 0.790 0.740 rg
+BT /F1 8.40 Tf 293.04 708.50 Td (   |   ) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.40 Tf 309.19 708.50 Td (linkedin.com/in/narjis-tabbassum) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 689.50 Td (EDUCATION) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 685.70 m 572.00 685.70 l S
+0.160 0.170 0.150 rg
+BT /F2 9.40 Tf 40.00 673.70 Td (Dayananda Sagar College of Engineering, Bengaluru) Tj ET
+0.370 0.360 0.330 rg
+BT /F2 8.80 Tf 525.03 673.70 Td (2024 - 2028) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.90 Tf 40.00 661.10 Td (B.E. in Artificial Intelligence & Machine Learning) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.90 Tf 524.87 661.10 Td (CGPA: 8.67) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 640.10 Td (TECHNICAL SKILLS) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 636.30 m 572.00 636.30 l S
+0.160 0.170 0.150 rg
+BT /F2 8.40 Tf 40.00 624.30 Td (Programming:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.40 Tf 150.00 624.30 Td (Python, JavaScript, C, C++, SQL) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.40 Tf 40.00 612.90 Td (Frontend:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.40 Tf 150.00 612.90 Td (HTML, CSS, React.js, Bootstrap) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.40 Tf 40.00 601.50 Td (Backend & Databases:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.40 Tf 150.00 601.50 Td (Node.js, Express.js, Django, Django REST Framework, MongoDB, SQL) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.40 Tf 40.00 590.10 Td (AI & Machine Learning:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.40 Tf 150.00 590.10 Td (Machine Learning, Deep Learning, Computer Vision, Scikit-learn, K-Means, DBSCAN, InceptionV3) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.40 Tf 40.00 578.70 Td (Tools:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.40 Tf 150.00 578.70 Td (Git, GitHub, Postman, Google Colab, Streamlit, Vercel) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 558.80 Td (PROJECTS) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 555.00 m 572.00 555.00 l S
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 543.00 Td (MIRROR AI) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 100.09 543.00 Td (|  Python, OpenCV, YOLO, ByteTrack, EasyOCR, FastAPI, React, SQLite) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 532.80 Td (Camera-based AI visual assistant for real-time object detection, persistent tracking, OCR text extraction, and optional VLM scene understanding.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 517.70 Td (Teacher Portal for AI Grading System) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 202.57 517.70 Td (|  React, Vite, TypeScript, Node.js, Express, Ollama \(qwen3:4b\)) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 7.60 Tf 547.79 517.70 Td (GitHub) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 507.50 Td (AI-oriented rubric short-answer grading workflow with local Ollama evaluation, Hindi/English support, teacher overrides, audit trail, and CSV bulk) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 497.60 Td (grading.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 482.50 Td (ArtisanConnect) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 110.52 482.50 Td (|  React, JavaScript, Node.js, Express.js, MongoDB, REST APIs, JWT) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 7.60 Tf 547.79 482.50 Td (GitHub) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 472.30 Td (Full-stack digital marketplace connecting local artisans with buyers, featuring dashboards, product and order management, and JWT authentication.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 457.20 Td (DisasterShield AI / SETU) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 155.09 457.20 Td (|  AI/ML, Geospatial Intelligence) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 7.60 Tf 547.79 457.20 Td (GitHub) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 447.00 Td (AI-powered multi-hazard disaster management platform for risk assessment, geographic intelligence, emergency preparedness, and resource) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 437.10 Td (coordination.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 422.00 Td (FARMA AI) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 94.05 422.00 Td (|  AI/ML, Computer Vision) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 7.60 Tf 547.79 422.00 Td (GitHub) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 411.80 Td (Smart farming platform with crop disease detection, fertilizer recommendations, weather alerts, market-price predictions, and farmer-to-consumer links.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 396.70 Td (Auto-Rickshaw Geo-Clustering) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 171.75 396.70 Td (|  Python, K-Means, DBSCAN, Haversine Distance, Streamlit) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 386.50 Td (Explored geographic patterns in Uber April 2014 trip-location data using clustering techniques and interactive Streamlit visualization.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 371.40 Td (Sunflower Disease Classification) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 181.76 371.40 Td (|  Python, Deep Learning, InceptionV3) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 361.20 Td (Deep learning image-classification prototype identifying sunflower diseases across approximately 400 images with approximately 74% accuracy.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 346.10 Td (MotiveX) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 81.41 346.10 Td (|  HTML, CSS, JavaScript, Python, Django, Django REST Framework) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 335.90 Td (Motivational web platform featuring user registration, REST API endpoint, and automated Monday inspirational quote email delivery.) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.50 Tf 40.00 320.80 Td (PetCare) Tj ET
+0.340 0.430 0.320 rg
+BT /F3 7.30 Tf 80.85 320.80 Td (|  HTML, CSS, JavaScript, Node.js, MongoDB) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 7.60 Tf 547.79 320.80 Td (GitHub) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 7.90 Tf 46.00 310.60 Td (Web application supporting stray-animal adoption and lost-pet reporting with image uploads for easier identification.) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 289.00 Td (ACHIEVEMENTS) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 285.20 m 572.00 285.20 l S
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 273.20 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.20 Tf 51.00 273.20 Td (Maintained 8.67 CGPA in B.E. Artificial Intelligence & Machine Learning at Dayananda Sagar College of Engineering.) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 260.20 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.20 Tf 51.00 260.20 Td (Sunflower disease classification prototype: approximately 74% accuracy using approximately 400 images \(InceptionV3\).) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 247.20 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F1 8.20 Tf 51.00 247.20 Td (Research progress tracking: coordinated tracking across 31 teams and 62 students \(topic: Demerits of LLM Model and its Solution\).) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 226.20 Td (LEADERSHIP & RESPONSIBILITIES) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 222.40 m 572.00 222.40 l S
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 210.40 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.10 Tf 51.00 210.40 Td (Anokhya 3.0 - DSCE:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 135.79 210.40 Td (Event organizing and coordination \(AI Picture to Prompt, BGMI, Valorant, Outdoor Treasure Hunt\); sponsorship and) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 51.00 199.60 Td (event-footfall planning \(estimated attendance: 500-1,000\).) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 186.40 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.10 Tf 51.00 186.40 Td (Team Public Relations & Operations:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 198.19 186.40 Td (Communication, public relations, team coordination, operational planning, leadership, collaboration, event) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 51.00 175.60 Td (coordination, and problem-solving.) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 162.40 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.10 Tf 51.00 162.40 Td (Research Coordination \(27 Sep - 6 Dec\):) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 208.74 162.40 Td (Tracked research progress involving 31 teams and 62 students on "Demerits of LLM Model and its) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 51.00 151.60 Td (Solution".) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 8.20 Tf 42.00 138.40 Td (-) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.10 Tf 51.00 138.40 Td (Student Communities:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 141.37 138.40 Td (Member, CodeZero | Member, Team Mudita \(Social Responsibility Cell, DSCE\) | Member, OSCode \(2024-Present\).) Tj ET
+0.340 0.430 0.320 rg
+BT /F2 9.30 Tf 40.00 117.20 Td (SOFT SKILLS & HOBBIES) Tj ET
+0.810 0.790 0.740 RG 0.80 w
+40.00 113.40 m 572.00 113.40 l S
+0.160 0.170 0.150 rg
+BT /F2 8.20 Tf 40.00 101.40 Td (Soft Skills:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 98.00 101.40 Td (Leadership, Communication, Public Relations, Team Coordination, Operational Planning, Event Management, Problem-Solving,) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 98.00 90.40 Td (Presentation and Anchoring) Tj ET
+0.160 0.170 0.150 rg
+BT /F2 8.20 Tf 40.00 76.90 Td (Hobbies:) Tj ET
+0.370 0.360 0.330 rg
+BT /F1 8.10 Tf 98.00 76.90 Td (Music, Painting, Video Editing, UI/UX Design) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40.00 706.50 105.13 717.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (tel:+919127557707) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [121.28 706.50 204.82 717.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (mailto:narjis.tabb@gmail.com) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [220.97 706.50 293.04 717.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [309.19 706.50 434.63 717.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/narjis-tabbassum/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [547.79 516.20 572.00 525.20] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT/Teacher-portal-for-AI-Grading-System) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [547.79 481.00 572.00 490.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT/ArtisanConnect) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [547.79 455.70 572.00 464.70] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT/AI-powered-disaster-intelligence-) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [547.79 420.50 572.00 429.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT/FARMA) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [547.79 319.30 572.00 328.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/NarjisT/pet-care-website) >> >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000332 00000 n 
+0000000402 00000 n 
+0000000477 00000 n 
+0000000555 00000 n 
+0000010357 00000 n 
+0000010513 00000 n 
+0000010681 00000 n 
+0000010848 00000 n 
+0000011034 00000 n 
+0000011238 00000 n 
+0000011420 00000 n 
+0000011621 00000 n 
+0000011794 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+11978
+%%EOF
